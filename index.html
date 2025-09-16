@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Apple Touch Icon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio</title>
+
+    <!-- swiper css -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+
+    <!-- box icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+        <!-- custom css -->
+        <link rel="stylesheet" href="css/style.css">
+        <!-- Manifest PWA -->
+        <link rel="manifest" href="/manifest.json">
+        <!-- Iconos PWA -->
+        <link rel="icon" type="image/png" sizes="192x192" href="images/icon-192.png">
+        <link rel="icon" type="image/png" sizes="512x512" href="images/icon-512.png">
+        <!-- Service Worker -->
+        <script>
+            if ('serviceWorker' in navigator) {
+                window.addEventListener('load', function() {
+                    navigator.serviceWorker.register('/service-worker.js');
+                });
+            }
+        </script>
+</head>
+
+<body>
+
+    <!-- header design -->
+    <header class="header">
+        <a href="#" class="logo">Portafolio</a>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Inicio</a>
+            <a href="#about">Sobre mi</a>
+            <a href="#services">Servicios</a>
+            <a href="#portfolio">Portfolio</a>
+        </nav>
+
+        <div class="bx bx-moon" id="darkMode-icon"></div>
+
+        <div class="bx bx-menu" id="menu-icon"></div>
+    </header>
+
+    <!-- home section design -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hola, soy</h3>
+            <h1>David Salas</h1>
+            <p>
+                Soy un desarrollador web que ama crear sitios web hermosos y funcionales
+                para personas que quieren hacer una diferencia en el mundo.
+            </p>
+            <p>Actualmente soy Ingeniero de Sistemas  de la UNA, donde me enseñaron a
+            crear sitios web hermosos y funcionales utilizando HTML, CSS, JavaScript y WordPress.</p>
+
+            <div class="social-media">
+                <a href="#" rel="noopener noreferrer" target="_blank" title="Facebook"><i class='bx bxl-facebook'></i> </a>
+                <a href="#" rel="noopener noreferrer" target="_blank" title="Twitter"><i class='bx bxl-twitter'></i> </a>
+                <a href="#" rel="noopener noreferrer" target="_blank" title="Instagram"><i class='bx bxl-instagram-alt'></i> </a>
+                <a href="#" rel="noopener noreferrer" target="_blank" title="LinkedIn"><i class='bx bxl-linkedin'></i> </a>
+            </div>
+
+            <a href="#" class="btn" rel="noopener noreferrer" target="_blank">Ver CV</a>
+        </div>
+
+        <div class="profession-container">
+            <div class="profession-box">
+                <div class="profession" style="--i:0;">
+                    <i class='bx bx-code-alt'></i>
+                    <h3>Web Developer</h3>
+                </div>
+                <div class="profession" style="--i:1;">
+                    <i class='bx bx-terminal'></i>
+                    <h3>Bash</h3>
+                </div>
+                <div class="profession" style="--i:2;">
+                    <i class='bx  bx-bug'></i>
+                    <h3>QA Engineer</h3>
+                </div>
+                <div class="profession" style="--i:3;">
+                    <i class='bx  bx-bracket'></i>
+                    <h3>Programador</h3>
+                </div>
+
+                <div class="circle"></div>
+            </div>
+
+            <div class="overlay"></div>
+        </div>
+
+        <div class="home-img">
+            <img src="images/home.png" alt="">
+        </div>
+    </section>
+
+    <!-- about section design -->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="images/about.png" alt="">
+        </div>
+
+        <div class="about-content">
+            <h2 class="heading">Sobre <span>Mi</span></h2>
+            <h3>
+                Hola a todos, bienvenidos a mi sitio web! Soy David Salas, un
+                apasionado desarrollador web que disfruta aprender nuevas tecnologías
+                y resolver problemas con código!
+            </h3>
+            <p>
+                Este sitio web es mi blog personal donde escribo sobre desarrollo web,
+                comparto mis proyectos y experiencias, y conecto con otros desarrolladores
+                y entusiastas de la tecnología. Aquí encontrarás artículos sobre HTML, CSS,
+                JavaScript, frameworks como React y Vue, herramientas como Git y VSCode, y
+                muchos otros temas que me interesan y me inspiran.
+            </p>
+            <p>
+                Gracias por visitar mi sitio web y conocerme mejor. Espero que hayas
+                disfrutado leyendo mis publicaciones en el blog y que las hayas encontrado
+                útiles e informativas. Si deseas leer más de mis publicaciones, suscríbete
+                a mi boletín donde envío actualizaciones semanales sobre tendencias y consejos
+                de desarrollo web. Si tienes algún comentario o sugerencia, no dudes en
+                hacérmelo saber. Me encantaría saber de ti.
+            </p>
+            <a href="#" class="btn">Leer Más</a>
+        </div>
+    </section>
+
+    <!-- services section design -->
+    <section class="services" id="services">
+        <h2 class="heading">Mis <span>Servicios</span></h2>
+
+        <div class="services-container">
+            <div class="services-box">
+                <i class='bx bx-code-alt'></i>
+                <h3>Desarrollo Web</h3>
+                <p>Soy un desarrollador web apasionado por crear sitios web funcionales y atractivos.   
+                    Me especializo en HTML, CSS y JavaScript para construir experiencias digitales excepcionales.
+                    Estoy comprometido con la calidad del código y la satisfacción del cliente.</p>
+                <a href="#" class="btn">Leer Más</a>
+            </div>
+            <div class="services-box">
+                <i class='bx bxs-paint'></i>
+                <h3>QA Engineer</h3>
+                <p>Como QA Engineer, me apasiona asegurar la calidad y el rendimiento de las aplicaciones web. 
+                   Utilizo herramientas como Selenium y JUnit para realizar pruebas automatizadas y garantizar 
+                   que cada función cumpla con los estándares más altos.</p>
+                <a href="#" class="btn">Leer Más</a>
+            </div>
+            <div class="services-box">
+                <i class='bx bx-bar-chart-alt'></i>
+                <h3>Bash</h3>
+                <p>Como experto en Bash, me especializo en la automatización de tareas y la creación de scripts 
+                   eficientes para mejorar la productividad. Utilizo Bash para gestionar sistemas, procesar 
+                   datos y facilitar flujos de trabajo.</p>
+                <a href="#" class="btn">Leer Más</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- portfolio section design -->
+    <section class="portfolio" id="portfolio">
+        <h2 class="heading">Últimos <span>Proyectos</span></h2>
+
+        <div class="portfolio-container">
+          
+            <div class="portfolio-box">
+                <img src="images/portafolio1.png" alt="">
+
+                <div class="portfolio-layer">
+                    <h4>Calculadora en GOLANG</h4>
+                    <p>Una calculadora simple desarrollada en GOLANG que permite realizar operaciones básicas.</p>
+                    <a href="https://12345star.github.io/calculadora-golang/" rel="noopener noreferrer" target="_blank"><i class='bx bx-code'></i></a>
+                </div>
+            </div>
+            <div class="portfolio-box">
+                <img src="images/portafolio2.png" alt="">
+
+                <div class="portfolio-layer">
+                    <h4>Portafolio</h4>
+                    <p>Una colección de mis proyectos más destacados, donde muestro mis habilidades en desarrollo web y diseño.</p>
+                    <a href="https://12345star.github.io" rel="noopener noreferrer" target="_blank"><i class='bx bx-code'></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer design -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2025 | David Salas todos los derechos reservados.</p>
+        </div>
+
+        <div class="footer-iconTop">
+            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+    
+        </div>
+    </footer>
+
+
+    <!-- scroll reveal -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!-- swiper js -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+
+    <!-- custom js -->
+    <script src="js/javascript.js"></script>
+</body>
+
+</html>
